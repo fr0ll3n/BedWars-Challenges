@@ -11,7 +11,7 @@ Hypixel-style Bed Wars Challenges plugin for BedWars2023 and BWProxy2023 (both m
 
 On Hypixel, Bed Wars Challenges are special modifiers players can activate before a match (e.g. no swords, toxic rain, etc.). Completing them unlocks cosmetics and effects.
 
-This plugin recreates that system for BedWars2023 networks – full GUI, 30 challenges (they are 9 more challenges but they don't work), shared MySQL support, and configurable rewards.
+This plugin recreates that system for BedWars2023 networks – full GUI, 30 challenges (there are 9 more challenges but they don't work), shared MySQL support, and configurable rewards.
 
 
 ## dependecies
